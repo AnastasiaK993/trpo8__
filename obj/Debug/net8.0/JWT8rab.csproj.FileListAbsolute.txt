@@ -1,0 +1,8 @@
+C:\Users\st310-08\Desktop\Кивалкина\JWT8rab\obj\Debug\net8.0\JWT8rab.csproj.AssemblyReference.cache
+C:\Users\st310-08\Desktop\Кивалкина\JWT8rab\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\st310-08\Desktop\Кивалкина\JWT8rab\obj\Debug\net8.0\JWT8rab.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\st310-08\Desktop\Кивалкина\JWT8rab\obj\Debug\net8.0\JWT8rab.AssemblyInfoInputs.cache
+C:\Users\st310-08\Desktop\Кивалкина\JWT8rab\obj\Debug\net8.0\JWT8rab.AssemblyInfo.cs
+C:\Users\st310-08\Desktop\Кивалкина\JWT8rab\obj\Debug\net8.0\JWT8rab.csproj.CoreCompileInputs.cache
+C:\Users\st310-08\Desktop\Кивалкина\JWT8rab\obj\Debug\net8.0\JWT8rab.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\st310-08\Desktop\Кивалкина\JWT8rab\obj\Debug\net8.0\JWT8rab.MvcApplicationPartsAssemblyInfo.cache
