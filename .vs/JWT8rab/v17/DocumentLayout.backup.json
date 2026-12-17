@@ -3,24 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\st310-08\\Desktop\\\u041A\u0438\u0432\u0430\u043B\u043A\u0438\u043D\u0430\\JWT8rab\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2358A53B-BD14-4B0A-8F78-0B8F35E49CD0}|JWT8rab.csproj|c:\\users\\st310-08\\desktop\\\u043A\u0438\u0432\u0430\u043B\u043A\u0438\u043D\u0430\\jwt8rab\\controllers\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2358A53B-BD14-4B0A-8F78-0B8F35E49CD0}|JWT8rab.csproj|solutionrelative:controllers\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2358A53B-BD14-4B0A-8F78-0B8F35E49CD0}|JWT8rab.csproj|c:\\users\\st310-08\\desktop\\\u043A\u0438\u0432\u0430\u043B\u043A\u0438\u043D\u0430\\jwt8rab\\models\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2358A53B-BD14-4B0A-8F78-0B8F35E49CD0}|JWT8rab.csproj|solutionrelative:models\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2358A53B-BD14-4B0A-8F78-0B8F35E49CD0}|JWT8rab.csproj|c:\\users\\st310-08\\desktop\\\u043A\u0438\u0432\u0430\u043B\u043A\u0438\u043D\u0430\\jwt8rab\\models\\kivalkinabd8context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2358A53B-BD14-4B0A-8F78-0B8F35E49CD0}|JWT8rab.csproj|solutionrelative:models\\kivalkinabd8context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2358A53B-BD14-4B0A-8F78-0B8F35E49CD0}|JWT8rab.csproj|c:\\users\\st310-08\\desktop\\\u043A\u0438\u0432\u0430\u043B\u043A\u0438\u043D\u0430\\jwt8rab\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2358A53B-BD14-4B0A-8F78-0B8F35E49CD0}|JWT8rab.csproj|solutionrelative:controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{2358A53B-BD14-4B0A-8F78-0B8F35E49CD0}|JWT8rab.csproj|c:\\users\\st310-08\\desktop\\\u043A\u0438\u0432\u0430\u043B\u043A\u0438\u043D\u0430\\jwt8rab\\controllers\\auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2358A53B-BD14-4B0A-8F78-0B8F35E49CD0}|JWT8rab.csproj|solutionrelative:controllers\\auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{2358A53B-BD14-4B0A-8F78-0B8F35E49CD0}|JWT8rab.csproj|c:\\users\\st310-08\\desktop\\\u043A\u0438\u0432\u0430\u043B\u043A\u0438\u043D\u0430\\jwt8rab\\models\\kivalkinabd8context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2358A53B-BD14-4B0A-8F78-0B8F35E49CD0}|JWT8rab.csproj|solutionrelative:models\\kivalkinabd8context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{2358A53B-BD14-4B0A-8F78-0B8F35E49CD0}|JWT8rab.csproj|c:\\users\\st310-08\\desktop\\\u043A\u0438\u0432\u0430\u043B\u043A\u0438\u043D\u0430\\jwt8rab\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2358A53B-BD14-4B0A-8F78-0B8F35E49CD0}|JWT8rab.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2358A53B-BD14-4B0A-8F78-0B8F35E49CD0}|JWT8rab.csproj|c:\\users\\st310-08\\desktop\\\u043A\u0438\u0432\u0430\u043B\u043A\u0438\u043D\u0430\\jwt8rab\\controllers\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2358A53B-BD14-4B0A-8F78-0B8F35E49CD0}|JWT8rab.csproj|solutionrelative:controllers\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2358A53B-BD14-4B0A-8F78-0B8F35E49CD0}|JWT8rab.csproj|c:\\users\\st310-08\\desktop\\\u043A\u0438\u0432\u0430\u043B\u043A\u0438\u043D\u0430\\jwt8rab\\models\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2358A53B-BD14-4B0A-8F78-0B8F35E49CD0}|JWT8rab.csproj|solutionrelative:models\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{2358A53B-BD14-4B0A-8F78-0B8F35E49CD0}|JWT8rab.csproj|c:\\users\\st310-08\\desktop\\\u043A\u0438\u0432\u0430\u043B\u043A\u0438\u043D\u0430\\jwt8rab\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -39,45 +43,58 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Desktop\\\u041A\u0438\u0432\u0430\u043B\u043A\u0438\u043D\u0430\\JWT8rab\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\st310-08\\Desktop\\\u041A\u0438\u0432\u0430\u043B\u043A\u0438\u043D\u0430\\JWT8rab\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T09:00:56.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "Task.cs",
               "DocumentMoniker": "C:\\Users\\st310-08\\Desktop\\\u041A\u0438\u0432\u0430\u043B\u043A\u0438\u043D\u0430\\JWT8rab\\Controllers\\Task.cs",
               "RelativeDocumentMoniker": "Controllers\\Task.cs",
-              "ToolTip": "C:\\Users\\st310-08\\Desktop\\\u041A\u0438\u0432\u0430\u043B\u043A\u0438\u043D\u0430\\JWT8rab\\Controllers\\Task.cs*",
-              "RelativeToolTip": "Controllers\\Task.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAANAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\st310-08\\Desktop\\\u041A\u0438\u0432\u0430\u043B\u043A\u0438\u043D\u0430\\JWT8rab\\Controllers\\Task.cs",
+              "RelativeToolTip": "Controllers\\Task.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-19T05:41:57.256Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "auth.cs",
               "DocumentMoniker": "C:\\Users\\st310-08\\Desktop\\\u041A\u0438\u0432\u0430\u043B\u043A\u0438\u043D\u0430\\JWT8rab\\Controllers\\auth.cs",
               "RelativeDocumentMoniker": "Controllers\\auth.cs",
-              "ToolTip": "C:\\Users\\st310-08\\Desktop\\\u041A\u0438\u0432\u0430\u043B\u043A\u0438\u043D\u0430\\JWT8rab\\Controllers\\auth.cs*",
-              "RelativeToolTip": "Controllers\\auth.cs*",
-              "ViewState": "AgIAABsAAAAAAAAAAAAwwDoAAAAPAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\st310-08\\Desktop\\\u041A\u0438\u0432\u0430\u043B\u043A\u0438\u043D\u0430\\JWT8rab\\Controllers\\auth.cs",
+              "RelativeToolTip": "Controllers\\auth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-19T04:37:03.359Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\st310-08\\Desktop\\\u041A\u0438\u0432\u0430\u043B\u043A\u0438\u043D\u0430\\JWT8rab\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\st310-08\\Desktop\\\u041A\u0438\u0432\u0430\u043B\u043A\u0438\u043D\u0430\\JWT8rab\\Program.cs*",
-              "RelativeToolTip": "Program.cs*",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAACQAAAADAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\st310-08\\Desktop\\\u041A\u0438\u0432\u0430\u043B\u043A\u0438\u043D\u0430\\JWT8rab\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABQAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-19T04:34:17.184Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "User.cs",
               "DocumentMoniker": "C:\\Users\\st310-08\\Desktop\\\u041A\u0438\u0432\u0430\u043B\u043A\u0438\u043D\u0430\\JWT8rab\\Models\\User.cs",
               "RelativeDocumentMoniker": "Models\\User.cs",
@@ -90,7 +107,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 5,
               "Title": "Task.cs",
               "DocumentMoniker": "C:\\Users\\st310-08\\Desktop\\\u041A\u0438\u0432\u0430\u043B\u043A\u0438\u043D\u0430\\JWT8rab\\Models\\Task.cs",
               "RelativeDocumentMoniker": "Models\\Task.cs",
@@ -109,7 +126,7 @@
               "RelativeDocumentMoniker": "Models\\KivalkinaBd8Context.cs",
               "ToolTip": "C:\\Users\\st310-08\\Desktop\\\u041A\u0438\u0432\u0430\u043B\u043A\u0438\u043D\u0430\\JWT8rab\\Models\\KivalkinaBd8Context.cs",
               "RelativeToolTip": "Models\\KivalkinaBd8Context.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-19T04:31:32.371Z",
               "EditorCaption": ""

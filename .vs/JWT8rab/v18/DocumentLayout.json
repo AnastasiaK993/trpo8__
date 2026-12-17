@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\JWT8rab\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2358A53B-BD14-4B0A-8F78-0B8F35E49CD0}|JWT8rab.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\jwt8rab\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2358A53B-BD14-4B0A-8F78-0B8F35E49CD0}|JWT8rab.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2358A53B-BD14-4B0A-8F78-0B8F35E49CD0}|JWT8rab.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\jwt8rab\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2358A53B-BD14-4B0A-8F78-0B8F35E49CD0}|JWT8rab.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2358A53B-BD14-4B0A-8F78-0B8F35E49CD0}|JWT8rab.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\jwt8rab\\models\\kivalkinabd8context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2358A53B-BD14-4B0A-8F78-0B8F35E49CD0}|JWT8rab.csproj|solutionrelative:models\\kivalkinabd8context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2358A53B-BD14-4B0A-8F78-0B8F35E49CD0}|JWT8rab.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\jwt8rab\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2358A53B-BD14-4B0A-8F78-0B8F35E49CD0}|JWT8rab.csproj|solutionrelative:controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2358A53B-BD14-4B0A-8F78-0B8F35E49CD0}|JWT8rab.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\jwt8rab\\controllers\\auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2358A53B-BD14-4B0A-8F78-0B8F35E49CD0}|JWT8rab.csproj|solutionrelative:controllers\\auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2358A53B-BD14-4B0A-8F78-0B8F35E49CD0}|JWT8rab.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\jwt8rab\\controllers\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2358A53B-BD14-4B0A-8F78-0B8F35E49CD0}|JWT8rab.csproj|solutionrelative:controllers\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2358A53B-BD14-4B0A-8F78-0B8F35E49CD0}|JWT8rab.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\jwt8rab\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2358A53B-BD14-4B0A-8F78-0B8F35E49CD0}|JWT8rab.csproj|solutionrelative:controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2358A53B-BD14-4B0A-8F78-0B8F35E49CD0}|JWT8rab.csproj|c:\\users\\anastasia\\desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\jwt8rab\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2358A53B-BD14-4B0A-8F78-0B8F35E49CD0}|JWT8rab.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TasksController.cs",
+              "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\JWT8rab\\Controllers\\TasksController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TasksController.cs",
+              "ToolTip": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\JWT8rab\\Controllers\\TasksController.cs",
+              "RelativeToolTip": "Controllers\\TasksController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T16:38:33.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "KivalkinaBd8Context.cs",
+              "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\JWT8rab\\Models\\KivalkinaBd8Context.cs",
+              "RelativeDocumentMoniker": "Models\\KivalkinaBd8Context.cs",
+              "ToolTip": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\JWT8rab\\Models\\KivalkinaBd8Context.cs",
+              "RelativeToolTip": "Models\\KivalkinaBd8Context.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAswCoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T16:37:41.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\JWT8rab\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\JWT8rab\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-02T13:40:00.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\JWT8rab\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\JWT8rab\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-02T13:39:54.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\JWT8rab\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\JWT8rab\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwAoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T13:39:35.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Task.cs",
+              "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\JWT8rab\\Controllers\\Task.cs",
+              "RelativeDocumentMoniker": "Controllers\\Task.cs",
+              "ToolTip": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\JWT8rab\\Controllers\\Task.cs",
+              "RelativeToolTip": "Controllers\\Task.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T13:39:35.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Auth.cs",
+              "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\JWT8rab\\Controllers\\Auth.cs",
+              "RelativeDocumentMoniker": "Controllers\\Auth.cs",
+              "ToolTip": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\JWT8rab\\Controllers\\Auth.cs",
+              "RelativeToolTip": "Controllers\\Auth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T13:39:35.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\JWT8rab\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Anastasia\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\4 \u043A\u0443\u0440\u0441\\JWT8rab\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAFkAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T13:39:35.598Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

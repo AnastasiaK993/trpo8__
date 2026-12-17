@@ -13,28 +13,30 @@ namespace JWT8rab.Controllers
 
     [ApiController]
     [Route("api/v1/auth")]
-    public class auth : ControllerBase
+    public class Auth : ControllerBase
     {
-        private readonly List<User> _users;
+        //private readonly List<User> _users;
+        private readonly KivalkinaBd8Context _db;
         private readonly IPasswordHasher<User> _hasher;
         private readonly IConfiguration _configuration;
-        public auth(List<User> users,IPasswordHasher<User> hasher,
+        public Auth(KivalkinaBd8Context db, IPasswordHasher<User> hasher,
             IConfiguration configuration)
         {
-            _users = users;
+            _db = db;
             _hasher = hasher;
             _configuration = configuration;
         }
-    
+
         public record AuthRequest(string Login, string Password);
         [HttpPost("register")]
         public IActionResult Register(AuthRequest request)
         {
-            if (_users.Any(u => u.Login == request.Login))
+            if (_db.Users.Any(u => u.Login == request.Login))
                 return Conflict("Логин уже существует");
-            var user = new User { Login = request.Login };
+            var user = new User { Login = request.Login ,Role="User"};
             user.PasswordHash = _hasher.HashPassword(user, request.Password);
-            _users.Add(user);
+            _db.Users.Add(user);
+            _db.SaveChanges();
             return Ok("Пользователь зарегистрирован");
         }
 
@@ -42,7 +44,7 @@ namespace JWT8rab.Controllers
         [HttpPost("login")]
         public IActionResult Login(AuthRequest request)
         {
-            var user = _users.Find(u => u.Login == request.Login);
+            var user = _db.Users.FirstOrDefault(u => u.Login == request.Login);
             if (user == null)
                 return Unauthorized("Неверная пара логин/пароль");
             var result = _hasher.VerifyHashedPassword(
@@ -58,12 +60,12 @@ namespace JWT8rab.Controllers
                 access_token = token
             });
         }
-    private string GenerateJwtToken(User user)
+        private string GenerateJwtToken(User user)
         {
             var claims = new[]
             {
 new Claim(ClaimTypes.Name, user.Login),
-new Claim(ClaimTypes.Role, "Admin")
+new Claim(ClaimTypes.Role, user.Role)
 };
             var key = new
             SymmetricSecurityKey(Encoding.UTF8.GetBytes(_configuration["Jwt:Key"]!));
